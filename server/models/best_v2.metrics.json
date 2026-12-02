@@ -1,0 +1,192 @@
+{
+ "model": "best_v2.pt",
+ "split": "test",
+ "note": "Measured on the 34-image test set (40 sign instances). Classes with no instance in the test set are NOT evaluated. With 1 to 5 instances per class these numbers are very noisy.",
+ "overall": {
+  "precision": 0.8,
+  "recall": 0.768,
+  "map50": 0.87,
+  "map50_95": 0.729
+ },
+ "classes": [
+  {
+   "name": "STOP",
+   "images": 1,
+   "instances": 1,
+   "precision": 0.788,
+   "recall": 1,
+   "map50": 0.995,
+   "map50_95": 0.995
+  },
+  {
+   "name": "no entry",
+   "images": 1,
+   "instances": 1,
+   "precision": 0.945,
+   "recall": 1,
+   "map50": 0.995,
+   "map50_95": 0.895
+  },
+  {
+   "name": "no parking",
+   "images": 1,
+   "instances": 1,
+   "precision": 0.43,
+   "recall": 1,
+   "map50": 0.995,
+   "map50_95": 0.895
+  },
+  {
+   "name": "no stopping",
+   "images": 4,
+   "instances": 4,
+   "precision": 1,
+   "recall": 0.785,
+   "map50": 0.995,
+   "map50_95": 0.858
+  },
+  {
+   "name": "no trucks",
+   "images": 1,
+   "instances": 1,
+   "precision": 0.631,
+   "recall": 1,
+   "map50": 0.995,
+   "map50_95": 0.895
+  },
+  {
+   "name": "pedestrian crossing ahead",
+   "images": 1,
+   "instances": 1,
+   "precision": 1,
+   "recall": 0,
+   "map50": 0.995,
+   "map50_95": 0.895
+  },
+  {
+   "name": "roundabout",
+   "images": 3,
+   "instances": 3,
+   "precision": 0.375,
+   "recall": 0.25,
+   "map50": 0.333,
+   "map50_95": 0.216
+  },
+  {
+   "name": "speed limit 100",
+   "images": 3,
+   "instances": 3,
+   "precision": 0.843,
+   "recall": 0.667,
+   "map50": 0.913,
+   "map50_95": 0.64
+  },
+  {
+   "name": "speed limit 20",
+   "images": 5,
+   "instances": 5,
+   "precision": 0.915,
+   "recall": 0.8,
+   "map50": 0.866,
+   "map50_95": 0.708
+  },
+  {
+   "name": "speed limit 30",
+   "images": 4,
+   "instances": 4,
+   "precision": 0.897,
+   "recall": 0.75,
+   "map50": 0.945,
+   "map50_95": 0.697
+  },
+  {
+   "name": "speed limit 40",
+   "images": 4,
+   "instances": 5,
+   "precision": 0.846,
+   "recall": 0.8,
+   "map50": 0.795,
+   "map50_95": 0.748
+  },
+  {
+   "name": "speed limit 50",
+   "images": 1,
+   "instances": 1,
+   "precision": 0.802,
+   "recall": 1,
+   "map50": 0.995,
+   "map50_95": 0.597
+  },
+  {
+   "name": "speed limit 60",
+   "images": 5,
+   "instances": 5,
+   "precision": 0.925,
+   "recall": 1,
+   "map50": 0.995,
+   "map50_95": 0.855
+  },
+  {
+   "name": "speed limit 70",
+   "images": 2,
+   "instances": 2,
+   "precision": 0.736,
+   "recall": 1,
+   "map50": 0.995,
+   "map50_95": 0.895
+  },
+  {
+   "name": "speed limit 80",
+   "images": 1,
+   "instances": 1,
+   "precision": 0.831,
+   "recall": 1,
+   "map50": 0.995,
+   "map50_95": 0.895
+  },
+  {
+   "name": "speed limit 90",
+   "images": 1,
+   "instances": 1,
+   "precision": 0.641,
+   "recall": 1,
+   "map50": 0.995,
+   "map50_95": 0.697
+  },
+  {
+   "name": "turn right",
+   "images": 1,
+   "instances": 1,
+   "precision": 1,
+   "recall": 0,
+   "map50": 0,
+   "map50_95": 0
+  }
+ ],
+ "class_names": [
+  "STOP",
+  "give way",
+  "no entry",
+  "no parking",
+  "no stopping",
+  "no trucks",
+  "no vehicles carrying dangerous goods",
+  "no vehicles carrying explosives",
+  "no vehicles carrying water pollutants",
+  "parking zone",
+  "pay parking zone",
+  "pedestrian crossing ahead",
+  "road works",
+  "roundabout",
+  "speed limit 100",
+  "speed limit 20",
+  "speed limit 30",
+  "speed limit 40",
+  "speed limit 50",
+  "speed limit 60",
+  "speed limit 70",
+  "speed limit 80",
+  "speed limit 90",
+  "turn right"
+ ]
+}
